@@ -1,0 +1,57 @@
+{
+  "example_only": true,
+  "warning": "SYNTHETIC INTERFACE EXAMPLE; NOT A FORMAL CASE OR SCIENTIFIC RESULT",
+  "slides": [
+    {
+      "key": "s01",
+      "role": "question",
+      "title": "Synthetic example: an evidence-bound slide plan",
+      "layout_index": 1,
+      "bullets": [
+        {
+          "text": "This bullet demonstrates an editable placeholder, not a research finding.",
+          "evidence_ids": ["EV-s01-c01"]
+        }
+      ],
+      "notes": "Explain that all content in this file is synthetic and only demonstrates the interface.",
+      "evidence": [
+        {
+          "id": "EV-s01-c01",
+          "source_id": "task_instruction",
+          "quote": "This bullet demonstrates an editable placeholder, not a research finding.",
+          "support_type": "task_instruction"
+        }
+      ],
+      "uncertainty": ["No real paper is attached to this interface example."]
+    },
+    {
+      "key": "s02",
+      "role": "result",
+      "title": "Synthetic result: 1.0 to 1.2 arbitrary units",
+      "title_evidence_ids": ["EV-s02-c01"],
+      "bullets": [
+        {
+          "text": "The synthetic value changed from 1.0 to 1.2 arbitrary units.",
+          "evidence_ids": ["EV-s02-c01"]
+        }
+      ],
+      "notes": "The numbers exist only to demonstrate exact quote and numeric-token checks.",
+      "notes_evidence_ids": ["EV-s02-c01"],
+      "evidence": [
+        {
+          "id": "EV-s02-c01",
+          "source_id": "SYNTHETIC_SOURCE",
+          "pdf_page": 1,
+          "locator": {
+            "section": "Synthetic example",
+            "bbox": [72, 72, 520, 180]
+          },
+          "quote": "Synthetic result increased from 1.0 to 1.2 arbitrary units.",
+          "extraction": "native-text",
+          "support_type": "direct"
+        }
+      ],
+      "uncertainty": ["The quote must exist in the actual synthetic PDF before the final checker can pass."]
+    }
+  ]
+}
